@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viral Shah | Senior Mobile Developer</title>
+    <style>
+        /* CSS Reset & Variables */
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --accent: #38bdf8;
+            --border: #334155;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Layout */
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem;
+        }
+
+        /* Header Section */
+        header {
+            text-align: center;
+            padding: 4rem 0 3rem 0;
+            border-bottom: 1px solid var(--border);
+            margin-bottom: 3rem;
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            margin: 0 0 0.5rem 0;
+            letter-spacing: -0.5px;
+        }
+
+        .title {
+            font-size: 1.2rem;
+            color: var(--accent);
+            margin: 0 0 1.5rem 0;
+            font-weight: 500;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+            font-size: 0.95rem;
+        }
+
+        .contact-info a {
+            color: var(--text-muted);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .contact-info a:hover {
+            color: var(--accent);
+        }
+
+        /* Typography & Components */
+        h2 {
+            font-size: 1.8rem;
+            margin-top: 0;
+            margin-bottom: 1.5rem;
+            color: var(--text-main);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        p {
+            color: var(--text-muted);
+            margin-bottom: 1.5rem;
+        }
+
+        /* Skills Tags */
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+            margin-bottom: 3rem;
+        }
+
+        .skill-tag {
+            background-color: var(--card-bg);
+            color: var(--accent);
+            padding: 0.4rem 1rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            border: 1px solid var(--border);
+            font-weight: 500;
+        }
+
+        /* Experience Cards */
+        .card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            transition: transform 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-2px);
+            border-color: #475569;
+        }
+
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            margin-bottom: 1rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .job-title {
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin: 0;
+        }
+
+        .company {
+            color: var(--accent);
+            font-weight: 500;
+        }
+
+        .date {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        /* Project Lists */
+        ul {
+            padding-left: 1.2rem;
+            color: var(--text-muted);
+            margin: 0;
+        }
+
+        li {
+            margin-bottom: 0.8rem;
+        }
+
+        li strong {
+            color: var(--text-main);
+            font-weight: 600;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 3rem 0;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            border-top: 1px solid var(--border);
+            margin-top: 2rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 600px) {
+            h1 { font-size: 2.2rem; }
+            .job-header { flex-direction: column; gap: 0.5rem; }
+            .card { padding: 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Viral Shah</h1>
+            <div class="title">Senior Mobile Application Developer</div>
+            <div class="contact-info">
+                <span>Surat, Gujarat (Open to Remote)</span>
+                <a href="mailto:viralpshah98@gmail.com">viralpshah98@gmail.com</a>
+                <a href="https://www.linkedin.com/in/viral-shah-dev" target="_blank">LinkedIn</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <section>
+            <h2>About Me</h2>
+            <p>Senior Mobile Application Developer with 4+ years of experience engineering high-performance, cross-platform applications using Flutter, React Native, and Native Android. Proven track record of accelerating development lifecycles by 70-80% through optimized CI/CD pipelines and delivering scalable solutions—including enterprise SDKs and Internet of Things (IoT) integrations—that support 1000+ active users. Adept at autonomous, end-to-end mobile architecture and deployment.</p>
+        </section>
+
+        <section>
+            <h2>Technical Arsenal</h2>
+            <div class="skills-container">
+                <span class="skill-tag">Flutter</span>
+                <span class="skill-tag">React Native</span>
+                <span class="skill-tag">Dart</span>
+                <span class="skill-tag">Kotlin & Java</span>
+                <span class="skill-tag">React.js</span>
+                <span class="skill-tag">Redux</span>
+                <span class="skill-tag">Android Studio</span>
+                <span class="skill-tag">Firebase</span>
+                <span class="skill-tag">SQL</span>
+                <span class="skill-tag">RESTful APIs</span>
+                <span class="skill-tag">CI/CD</span>
+                <span class="skill-tag">RevenueCat</span>
+            </div>
+        </section>
+
+        <section>
+            <h2>Experience & Featured Projects</h2>
+
+            <div class="card">
+                <div class="job-header">
+                    <h3 class="job-title">Senior Flutter Developer <span class="company">@ SolGuruz</span></h3>
+                    <span class="date">02/2024 — Current</span>
+                </div>
+                <ul>
+                    <li><strong>Iterable Flutter SDK:</strong> Developed an enterprise-grade cross-platform SDK for ad campaigns, integrating JWT authentication and dynamic endpoint selection, reducing native push notification latency by 80%.</li>
+                    <li><strong>Nurses Now:</strong> Engineered a healthcare ecosystem connecting medical assistants with hospitals. Implemented AI-powered job recommendations that improved shift match rates by 65-70%.</li>
+                    <li><strong>Mi-Football:</strong> Built a full-scale social networking platform using Flutter, featuring real-time socket chat and live match data integration for 1000+ active users.</li>
+                    <li><strong>Radon Mitigation Designer:</strong> Architected an interactive drag-and-drop canvas tool with automated PDF exports and RevenueCat subscription management, driving a 70-80% increase in premium conversions.</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <div class="job-header">
+                    <h3 class="job-title">Flutter Developer <span class="company">@ Pseudocode Pvt. Ltd.</span></h3>
+                    <span class="date">02/2023 — 03/2024</span>
+                </div>
+                <ul>
+                    <li><strong>Aadee:</strong> Engineered a multi-language RESTful API-driven parental guidance app with secure paywalls, increasing active user retention by 70%.</li>
+                    <li><strong>Secretariat:</strong> Architected a news publishing platform utilizing dynamic UI rendering to instantly populate diverse media, improving content load speeds by 60-65%.</li>
+                    <li><strong>ARION IoT Monitors:</strong> Built an IoT-integrated app enabling instant industrial meter onboarding via QR scanning, reducing manual monitoring by 40 hours/week.</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <div class="job-header">
+                    <h3 class="job-title">React Native Developer <span class="company">@ Resonent Techolabs</span></h3>
+                    <span class="date">02/2021 — 01/2023</span>
+                </div>
+                <ul>
+                    <li><strong>IoT Looms Management:</strong> Architected an IoT system using MQTT protocols for real-time machine monitoring, decreasing downtime by 40-50% for 100+ factory operators.</li>
+                    <li><strong>Solid Waste Management:</strong> Deployed an application enabling live GPS tracking of collection trucks and automated pricing calculations.</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <div class="job-header">
+                    <h3 class="job-title">Android Developer <span class="company">@ Vasundhara Infotech</span></h3>
+                    <span class="date">04/2020 — 02/2021</span>
+                </div>
+                <ul>
+                    <li><strong>Kridle:</strong> Engineered a dynamic greeting card and video creation platform utilizing Retrofit API integrations, driving an 80% increase in user retention.</li>
+                    <li><strong>GPS Area Calculator:</strong> Developed a precision mapping utility using geolocation APIs to calculate multi-point distances for 1000+ active users.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2>Education</h2>
+            <div class="card" style="margin-bottom: 0;">
+                <div class="job-header" style="border-bottom: none; padding-bottom: 0; margin-bottom: 0;">
+                    <h3 class="job-title">Bachelor of Technology (B.E.) <span class="company">@ Uka Tarsadia University</span></h3>
+                    <span class="date">Graduated 01/2020</span>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>© 2026 Viral Shah. Built for the modern web.</p>
+    </footer>
+
+</body>
+</html>
